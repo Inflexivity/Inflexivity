@@ -30,4 +30,4 @@ flowchart LR
     R[Respaldos<br/>PowerShell] -->|respalda| DB
 ```
 
-Todos los repositorios tienen pruebas automáticas con GitHub Actions.
+Cada repositorio tiene pruebas, y casi todos las corren con GitHub Actions en cada push.
